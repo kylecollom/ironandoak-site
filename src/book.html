@@ -1,0 +1,62 @@
+<!-- title: Book an appointment | Iron & Oak Barber Co. | desc: Book a haircut, shave or beard trim at Iron & Oak Barber Co. online: pick a service, a barber and an open time. -->
+<section class="book-head page-head">
+  <img class="hero-bg" src="img/stock/interior.jpg" alt="" width="1023" height="683">
+  <div class="wrap">
+    <h1>Book a chair</h1>
+    <p class="lede">Pick a service, a barber and a time. Nothing to pay now.</p>
+  </div>
+</section>
+<section class="book-band">
+  <div class="wrap book-grid" id="booker">
+    <div class="steps-col">
+      <section class="step" data-step="1">
+        <header class="step-head"><span class="step-n">1</span><h2>Service</h2><p class="step-sum" data-sum="1"></p><button class="step-edit" type="button" data-edit="1">Change</button></header>
+        <div class="step-body" data-body="1"></div>
+      </section>
+      <section class="step" data-step="2">
+        <header class="step-head"><span class="step-n">2</span><h2>Barber</h2><p class="step-sum" data-sum="2"></p><button class="step-edit" type="button" data-edit="2">Change</button></header>
+        <div class="step-body" data-body="2"></div>
+      </section>
+      <section class="step" data-step="3">
+        <header class="step-head"><span class="step-n">3</span><h2>Day and time</h2><p class="step-sum" data-sum="3"></p><button class="step-edit" type="button" data-edit="3">Change</button></header>
+        <div class="step-body" data-body="3"></div>
+      </section>
+      <section class="step" data-step="4">
+        <header class="step-head"><span class="step-n">4</span><h2>Your details</h2></header>
+        <div class="step-body" data-body="4">
+          <form class="details" name="booking" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
+            <input type="hidden" name="form-name" value="booking">
+            <input type="hidden" name="appointment">
+            <p hidden><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+            <div class="field-row">
+              <label class="field"><span>First and last name</span><input name="name" autocomplete="name" required></label>
+              <label class="field"><span>Mobile number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+            </div>
+            <label class="field"><span>Email <i>(for your confirmation)</i></span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="field"><span>Anything we should know? <i>(optional)</i></span><textarea name="notes" rows="3" placeholder="Photo of the cut you want, a sensitive scalp, first visit..."></textarea></label>
+            <label class="check"><input type="checkbox" name="reminder" checked><span>Text me a reminder the day before</span></label>
+            <label class="check"><input type="checkbox" name="standing" data-standing><span>Make it a standing appointment</span></label>
+            <div class="standing" hidden data-standing-opts>
+              <span>Every</span>
+              <select name="every" aria-label="How often"><option>2 weeks</option><option selected>3 weeks</option><option>4 weeks</option><option>6 weeks</option></select>
+              <span>with the same barber and time.</span>
+            </div>
+            <p class="form-error" role="alert" hidden></p>
+            <button class="btn btn-brass btn-block" type="submit">Confirm booking</button>
+            <p class="fine">Free to change or cancel up to 12 hours ahead. Missed appointments are charged half the service.</p>
+          </form>
+        </div>
+      </section>
+    </div>
+    <aside class="summary" aria-label="Your appointment">
+      <div class="summary-card">
+        <p class="summary-title">Your appointment</p>
+        <dl class="summary-list" data-summary></dl>
+        <div class="summary-total"><span>Total</span><span data-total>$0</span></div>
+        <p class="summary-note">Pay in the chair. Card, phone or cash.</p>
+      </div>
+    </aside>
+    <div class="done" hidden data-done></div>
+  </div>
+</section>
+<div class="mbar" data-mbar hidden><div><span data-mbar-what></span><strong data-mbar-total></strong></div><a class="btn btn-brass" href="#booker" data-mbar-go>Continue</a></div>
