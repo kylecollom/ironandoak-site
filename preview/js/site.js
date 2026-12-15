@@ -175,13 +175,17 @@
     window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(move); } }, { passive: true }); move();
   }
 
-  // Logo: the razor blade swings open once, then on hover
-  var nm = document.querySelector('.nav-mark');
-  if (nm && !reduce) {
-    var swing = function () { nm.classList.remove('open'); void nm.getBoundingClientRect(); nm.classList.add('open'); };
-    nm.addEventListener('animationend', function () { nm.classList.remove('open'); });
-    setTimeout(swing, 700);
-    var br = nm.closest('.brand');
-    if (br) br.addEventListener('mouseenter', function () { if (!nm.classList.contains('open')) swing(); });
+  // Logo: the razor blade swings open once (hero mark on the home page, else the nav), then on hover
+  if (!reduce) {
+    var swingable = function (el) {
+      var swing = function () { el.classList.remove('open'); void el.getBoundingClientRect(); el.classList.add('open'); };
+      el.addEventListener('animationend', function (e) { if (e.target !== el) el.classList.remove('open'); });
+      var host = el.closest('.brand') || el;
+      host.addEventListener('mouseenter', function () { if (!el.classList.contains('open')) swing(); });
+      return swing;
+    };
+    var nm = document.querySelector('.nav-mark'), hm = document.querySelector('.hero-mark');
+    var navSwing = nm && swingable(nm), heroSwing = hm && swingable(hm);
+    if (heroSwing) setTimeout(heroSwing, 900); else if (navSwing) setTimeout(navSwing, 700);
   }
 })();
