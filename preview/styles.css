@@ -62,8 +62,11 @@ p { margin: 0; }
 .nav-mark { width: 38px; height: 53px; overflow: visible; }
 .mark .blade { transform-box: view-box; transform-origin: 140px 95px; }
 .nav-mark.open .blade { animation: razor 1.7s cubic-bezier(.45, 0, .2, 1) both; }
-.hero-mark { display: block; width: 90px; height: 126px; overflow: visible; margin-bottom: 26px; animation: up .9s var(--ease) both; cursor: pointer; }
-.hero-mark.open .blade { animation: razor-r 2s cubic-bezier(.45, 0, .2, 1) both; }
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 40px; }
+.hero-art { padding-right: 4%; }
+.hero-mark { display: block; width: 300px; height: 416px; overflow: visible; cursor: pointer; filter: drop-shadow(0 18px 40px rgba(0, 0, 0, .55)); animation: markin 1.2s var(--ease) .3s both; }
+@keyframes markin { from { opacity: 0; transform: translateY(24px) scale(.94); } to { opacity: 1; transform: none; } }
+.hero-mark.open .blade { animation: razor 2.2s cubic-bezier(.45, 0, .2, 1) both; }
 @keyframes razor-r { 0% { transform: rotate(0); } 30% { transform: rotate(-118deg) scaleX(1.8); } 65% { transform: rotate(-118deg) scaleX(1.8); } 100% { transform: rotate(0); } }
 @keyframes razor { 0% { transform: rotate(0); } 32% { transform: rotate(122deg) scaleX(1.8); } 62% { transform: rotate(122deg) scaleX(1.8); } 100% { transform: rotate(0); } }
 .nav-links { flex: 1; display: flex; justify-content: flex-end; gap: 6px; }
@@ -85,7 +88,7 @@ p { margin: 0; }
 @keyframes drift { from { transform: scale(1.12); } to { transform: scale(1); } }
 .hero::before, .page-head::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(26, 23, 20, .92) 0, rgba(26, 23, 20, .7) 42%, rgba(26, 23, 20, .15) 80%), linear-gradient(180deg, rgba(26, 23, 20, .6) 0, rgba(26, 23, 20, 0) 25%); }
 .hero-inner, .page-head > .wrap { position: relative; z-index: 2; }
-.hero { padding: 160px 0 170px; }
+.hero { padding: 180px 0 170px; }
 .hero-copy { max-width: 620px; }
 .hero h1 { color: var(--bone); }
 .lines span { display: block; }
@@ -112,7 +115,8 @@ p { margin: 0; }
 .jump a:hover { background: var(--bone); color: var(--black); }
 @media (max-width: 860px) {
   .hero { padding: 120px 0 120px; }
-  .hero-mark { width: 58px; height: 81px; margin-bottom: 20px; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .hero-art { display: none; }
   .hero::before, .page-head::before { background: linear-gradient(180deg, rgba(26, 23, 20, .55) 0, rgba(26, 23, 20, .7) 45%, rgba(26, 23, 20, .92) 100%); }
   .page-head { padding: 130px 0 56px; }
   .page-head-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }

@@ -185,7 +185,8 @@
       return swing;
     };
     var nm = document.querySelector('.nav-mark'), hm = document.querySelector('.hero-mark');
+    if (hm && !hm.getClientRects().length) hm = null;
     var navSwing = nm && swingable(nm), heroSwing = hm && swingable(hm);
-    if (heroSwing) setTimeout(heroSwing, 900); else if (navSwing) setTimeout(navSwing, 700);
+    if (heroSwing) setTimeout(heroSwing, 1300); else if (navSwing) setTimeout(navSwing, 700);
   }
 })();
