@@ -74,6 +74,9 @@ BARBERS = [
 
 MARK_PARTS = (
     '<circle cx="140" cy="204" r="92" fill="none" stroke="{ring}" stroke-width="18"/>'
+    '<g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/>'
+    '<path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/>'
+    '<path d="M 149 122 L 149 262" stroke="{pin}" stroke-width="2"/></g>'
     '<path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="{pin}"/>'
     '<rect x="129" y="79" width="22" height="250" rx="11" fill="{handle}"/>'
     '<rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="{pin}"/>'

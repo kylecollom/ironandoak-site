@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The barbers | Iron & Oak Barber Co.</title>
+<meta name="claude:search" content="A demo website for a fictional neighborhood barbershop, Iron and Oak Barber Co. Visitors browse the service menu, meet the barbers and book an appointment online by picking a service, a barber and an open time. Dark barber-black and bone pages with brass accents, a classic serif and a barber-pole stripe.">
+<meta name="description" content="Meet the four barbers at Iron & Oak Barber Co., see the days they work and book a chair with the one you want.">
+<meta property="og:title" content="The barbers | Iron & Oak Barber Co.">
+<meta property="og:description" content="Meet the four barbers at Iron & Oak Barber Co., see the days they work and book a chair with the one you want.">
+<meta name="theme-color" content="#1A1714">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="pg-barbers">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="Iron &amp; Oak Barber Co. home"><svg class="mark nav-mark" viewBox="34 44 212 294" aria-hidden="true"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/><g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/><path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/><path d="M 149 122 L 149 262" stroke="#B08D57" stroke-width="2"/></g><path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="#B08D57"/><rect x="129" y="79" width="22" height="250" rx="11" fill="#F3EBDD"/><rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="#B08D57"/><circle cx="140" cy="95" r="3.5" fill="#B08D57"/><circle cx="140" cy="311" r="3.5" fill="#B08D57"/><clipPath id="mk5"><rect x="123" y="284" width="34" height="24"/></clipPath><g clip-path="url(#mk5)"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/></g><line x1="127" y1="285.5" x2="153" y2="285.5" stroke="#1A1714" stroke-width="3"/><line x1="127" y1="306.5" x2="153" y2="306.5" stroke="#1A1714" stroke-width="3"/><line x1="127.5" y1="101" x2="127.5" y2="123" stroke="#1A1714" stroke-width="3"/><line x1="152.5" y1="101" x2="152.5" y2="123" stroke="#1A1714" stroke-width="3"/></svg><span>Iron &amp; Oak</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="services.html">Services</a><a href="barbers.html" aria-current="page">Barbers</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit</a></nav>
+    <a class="btn btn-brass nav-book" href="book.html">Book now</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <nav class="wrap" aria-label="Mobile"><a href="services.html">Services</a><a href="barbers.html" aria-current="page">Barbers</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit</a><a href="book.html" class="btn btn-brass">Book now</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <img class="hero-bg" src="img/stock/row.jpg" alt="" width="1024" height="683">
+  <div class="wrap page-head-grid">
+    <div>
+      <h1>The barbers</h1>
+      <p class="lede">All four of us do the whole menu, but everybody has something they are best at. Most regulars stick with one barber. If you are in a hurry, book whoever is free first.</p>
+    </div>
+  </div>
+</section>
+<section class="barbers-band">
+  <div class="wrap barbers"><article class="barber reveal" id="walt">
+  <figure class="barber-photo"><img src="img/stock/razor.jpg" alt="" loading="lazy" width="1024" height="683"></figure>
+  <div class="barber-copy">
+    <h2>Walt Brannon</h2>
+    <p class="role">Owner and barber, 22 years behind the chair. Best at hot towel shaves and classic cuts.</p>
+    <p>Walt opened Iron & Oak after two decades behind other people's chairs. He still keeps his own razors and still asks how you'd like it before he picks up the clippers.</p>
+    <div class="days" aria-label="Days in the shop"><span class="on">Tue</span> <span class="on">Wed</span> <span class="on">Thu</span> <span class="on">Fri</span> <span class="on">Sat</span></div>
+    <p class="next" data-next="walt">Checking the book&hellip;</p>
+    <a class="btn btn-dark" href="book.html#b=walt">Book with Walt</a>
+  </div>
+</article><article class="barber reveal flip" id="dez">
+  <figure class="barber-photo"><img src="img/stock/tools.jpg" alt="" loading="lazy" width="1024" height="683"></figure>
+  <div class="barber-copy">
+    <h2>Dez Carter</h2>
+    <p class="role">Barber, 9 years behind the chair. Best at skin fades and sharp line-ups.</p>
+    <p>Dez does the cleanest fade in the shop and will tell you honestly whether your cowlick will let you have the cut in the photo.</p>
+    <div class="days" aria-label="Days in the shop"><span class="on">Tue</span> <span class="on">Wed</span> <span class="off">Thu</span> <span class="on">Fri</span> <span class="on">Sat</span></div>
+    <p class="next" data-next="dez">Checking the book&hellip;</p>
+    <a class="btn btn-dark" href="book.html#b=dez">Book with Dez</a>
+  </div>
+</article><article class="barber reveal" id="nico">
+  <figure class="barber-photo"><img src="img/stock/antique.jpg" alt="" loading="lazy" width="1024" height="683"></figure>
+  <div class="barber-copy">
+    <h2>Nico Ferraro</h2>
+    <p class="role">Barber, 7 years behind the chair. Best at scissor cuts and longer hair.</p>
+    <p>Nico trained in a salon before switching to barbering, so the shears come out more than the clippers. Good with curls and with anyone growing it out.</p>
+    <div class="days" aria-label="Days in the shop"><span class="off">Tue</span> <span class="on">Wed</span> <span class="on">Thu</span> <span class="on">Fri</span> <span class="on">Sat</span></div>
+    <p class="next" data-next="nico">Checking the book&hellip;</p>
+    <a class="btn btn-dark" href="book.html#b=nico">Book with Nico</a>
+  </div>
+</article><article class="barber reveal flip" id="ray">
+  <figure class="barber-photo"><img src="img/stock/kit.jpg" alt="" loading="lazy" width="1024" height="683"></figure>
+  <div class="barber-copy">
+    <h2>Ray Okafor</h2>
+    <p class="role">Barber, 12 years behind the chair. Best at beards, sculpting and gray blending.</p>
+    <p>Ray treats a beard like a haircut: shape first, then detail. He is the one to see if you are not sure what your beard should be doing.</p>
+    <div class="days" aria-label="Days in the shop"><span class="on">Tue</span> <span class="off">Wed</span> <span class="on">Thu</span> <span class="on">Fri</span> <span class="on">Sat</span></div>
+    <p class="next" data-next="ray">Checking the book&hellip;</p>
+    <a class="btn btn-dark" href="book.html#b=ray">Book with Ray</a>
+  </div>
+</article></div>
+</section>
+<section class="cta-band">
+  <div class="wrap cta-row reveal">
+    <h2>Not sure who to see?</h2>
+    <p>Book the first open chair and you will get whoever is free.</p>
+    <a class="btn btn-brass" href="book.html#b=any">First available</a>
+  </div>
+</section>
+
+</main>
+<div class="pole" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <svg class="mark foot-mark" viewBox="34 44 212 294" aria-hidden="true"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/><g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/><path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/><path d="M 149 122 L 149 262" stroke="#B08D57" stroke-width="2"/></g><path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="#B08D57"/><rect x="129" y="79" width="22" height="250" rx="11" fill="#F3EBDD"/><rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="#B08D57"/><circle cx="140" cy="95" r="3.5" fill="#B08D57"/><circle cx="140" cy="311" r="3.5" fill="#B08D57"/><clipPath id="mk1"><rect x="123" y="284" width="34" height="24"/></clipPath><g clip-path="url(#mk1)"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/></g><line x1="127" y1="285.5" x2="153" y2="285.5" stroke="#1A1714" stroke-width="3"/><line x1="127" y1="306.5" x2="153" y2="306.5" stroke="#1A1714" stroke-width="3"/><line x1="127.5" y1="101" x2="127.5" y2="123" stroke="#1A1714" stroke-width="3"/><line x1="152.5" y1="101" x2="152.5" y2="123" stroke="#1A1714" stroke-width="3"/></svg>
+      <p class="foot-name">Iron &amp; Oak</p>
+      <p class="foot-sub"><span></span>Barber Co.<span></span></p>
+    </div>
+    <div><h2>Visit</h2><p>112 Foundry Row<br>Upstate South Carolina</p><p><a href="tel:+18645550187">(864) 555-0187</a><br><a href="mailto:chair@ironandoak.example">chair@ironandoak.example</a></p></div>
+    <div><h2>Hours</h2><dl class="foot-hours"><div class="hrow"><dt>Tuesday to Friday</dt><dd>9 a.m. to 7 p.m.</dd></div><div class="hrow"><dt>Saturday</dt><dd>8 a.m. to 3 p.m.</dd></div><div class="hrow"><dt>Sunday and Monday</dt><dd>Closed</dd></div></dl></div>
+    <div><h2>Follow</h2><p><a href="gallery.html">Instagram</a><br><a href="gallery.html">Facebook</a><br><a href="book.html">Book online any time</a></p></div>
+  </div>
+  <div class="wrap foot-base">
+    <span>&copy; <span data-year>2026</span> Iron &amp; Oak Barber Co. A demo barbershop built for a portfolio. <a href="gallery.html#credits">Photo credits</a></span>
+    <span>Website and booking by Amplify</span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

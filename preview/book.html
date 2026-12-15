@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment | Iron & Oak Barber Co.</title>
+<meta name="claude:search" content="A demo website for a fictional neighborhood barbershop, Iron and Oak Barber Co. Visitors browse the service menu, meet the barbers and book an appointment online by picking a service, a barber and an open time. Dark barber-black and bone pages with brass accents, a classic serif and a barber-pole stripe.">
+<meta name="description" content="Book a haircut, shave or beard trim at Iron & Oak Barber Co. online: pick a service, a barber and an open time.">
+<meta property="og:title" content="Book an appointment | Iron & Oak Barber Co.">
+<meta property="og:description" content="Book a haircut, shave or beard trim at Iron & Oak Barber Co. online: pick a service, a barber and an open time.">
+<meta name="theme-color" content="#1A1714">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="pg-book">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="Iron &amp; Oak Barber Co. home"><svg class="mark nav-mark" viewBox="34 44 212 294" aria-hidden="true"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/><g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/><path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/><path d="M 149 122 L 149 262" stroke="#B08D57" stroke-width="2"/></g><path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="#B08D57"/><rect x="129" y="79" width="22" height="250" rx="11" fill="#F3EBDD"/><rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="#B08D57"/><circle cx="140" cy="95" r="3.5" fill="#B08D57"/><circle cx="140" cy="311" r="3.5" fill="#B08D57"/><clipPath id="mk8"><rect x="123" y="284" width="34" height="24"/></clipPath><g clip-path="url(#mk8)"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/></g><line x1="127" y1="285.5" x2="153" y2="285.5" stroke="#1A1714" stroke-width="3"/><line x1="127" y1="306.5" x2="153" y2="306.5" stroke="#1A1714" stroke-width="3"/><line x1="127.5" y1="101" x2="127.5" y2="123" stroke="#1A1714" stroke-width="3"/><line x1="152.5" y1="101" x2="152.5" y2="123" stroke="#1A1714" stroke-width="3"/></svg><span>Iron &amp; Oak</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="services.html">Services</a><a href="barbers.html">Barbers</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit</a></nav>
+    <a class="btn btn-brass nav-book" href="book.html">Book now</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <nav class="wrap" aria-label="Mobile"><a href="services.html">Services</a><a href="barbers.html">Barbers</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit</a><a href="book.html" class="btn btn-brass">Book now</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="book-head page-head">
+  <img class="hero-bg" src="img/stock/interior.jpg" alt="" width="1023" height="683">
+  <div class="wrap">
+    <h1>Book a chair</h1>
+    <p class="lede">Pick a service, a barber and a time. Nothing to pay now.</p>
+  </div>
+</section>
+<section class="book-band">
+  <div class="wrap book-grid" id="booker">
+    <div class="steps-col">
+      <section class="step" data-step="1">
+        <header class="step-head"><span class="step-n">1</span><h2>Service</h2><p class="step-sum" data-sum="1"></p><button class="step-edit" type="button" data-edit="1">Change</button></header>
+        <div class="step-body" data-body="1"></div>
+      </section>
+      <section class="step" data-step="2">
+        <header class="step-head"><span class="step-n">2</span><h2>Barber</h2><p class="step-sum" data-sum="2"></p><button class="step-edit" type="button" data-edit="2">Change</button></header>
+        <div class="step-body" data-body="2"></div>
+      </section>
+      <section class="step" data-step="3">
+        <header class="step-head"><span class="step-n">3</span><h2>Day and time</h2><p class="step-sum" data-sum="3"></p><button class="step-edit" type="button" data-edit="3">Change</button></header>
+        <div class="step-body" data-body="3"></div>
+      </section>
+      <section class="step" data-step="4">
+        <header class="step-head"><span class="step-n">4</span><h2>Your details</h2></header>
+        <div class="step-body" data-body="4">
+          <form class="details" name="booking" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
+            <input type="hidden" name="form-name" value="booking">
+            <input type="hidden" name="appointment">
+            <p hidden><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+            <div class="field-row">
+              <label class="field"><span>First and last name</span><input name="name" autocomplete="name" required></label>
+              <label class="field"><span>Mobile number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+            </div>
+            <label class="field"><span>Email <i>(for your confirmation)</i></span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="field"><span>Anything we should know? <i>(optional)</i></span><textarea name="notes" rows="3" placeholder="Photo of the cut you want, a sensitive scalp, first visit..."></textarea></label>
+            <label class="check"><input type="checkbox" name="reminder" checked><span>Text me a reminder the day before</span></label>
+            <label class="check"><input type="checkbox" name="standing" data-standing><span>Make it a standing appointment</span></label>
+            <div class="standing" hidden data-standing-opts>
+              <span>Every</span>
+              <select name="every" aria-label="How often"><option>2 weeks</option><option selected>3 weeks</option><option>4 weeks</option><option>6 weeks</option></select>
+              <span>with the same barber and time.</span>
+            </div>
+            <p class="form-error" role="alert" hidden></p>
+            <button class="btn btn-brass btn-block" type="submit">Confirm booking</button>
+            <p class="fine">Free to change or cancel up to 12 hours ahead. Missed appointments are charged half the service.</p>
+          </form>
+        </div>
+      </section>
+    </div>
+    <aside class="summary" aria-label="Your appointment">
+      <div class="summary-card">
+        <p class="summary-title">Your appointment</p>
+        <dl class="summary-list" data-summary></dl>
+        <div class="summary-total"><span>Total</span><span data-total>$0</span></div>
+        <p class="summary-note">Pay in the chair. Card, phone or cash.</p>
+      </div>
+    </aside>
+    <div class="done" hidden data-done></div>
+  </div>
+</section>
+<div class="mbar" data-mbar hidden><div><span data-mbar-what></span><strong data-mbar-total></strong></div><a class="btn btn-brass" href="#booker" data-mbar-go>Continue</a></div>
+
+</main>
+<div class="pole" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <svg class="mark foot-mark" viewBox="34 44 212 294" aria-hidden="true"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/><g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/><path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/><path d="M 149 122 L 149 262" stroke="#B08D57" stroke-width="2"/></g><path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="#B08D57"/><rect x="129" y="79" width="22" height="250" rx="11" fill="#F3EBDD"/><rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="#B08D57"/><circle cx="140" cy="95" r="3.5" fill="#B08D57"/><circle cx="140" cy="311" r="3.5" fill="#B08D57"/><clipPath id="mk1"><rect x="123" y="284" width="34" height="24"/></clipPath><g clip-path="url(#mk1)"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/></g><line x1="127" y1="285.5" x2="153" y2="285.5" stroke="#1A1714" stroke-width="3"/><line x1="127" y1="306.5" x2="153" y2="306.5" stroke="#1A1714" stroke-width="3"/><line x1="127.5" y1="101" x2="127.5" y2="123" stroke="#1A1714" stroke-width="3"/><line x1="152.5" y1="101" x2="152.5" y2="123" stroke="#1A1714" stroke-width="3"/></svg>
+      <p class="foot-name">Iron &amp; Oak</p>
+      <p class="foot-sub"><span></span>Barber Co.<span></span></p>
+    </div>
+    <div><h2>Visit</h2><p>112 Foundry Row<br>Upstate South Carolina</p><p><a href="tel:+18645550187">(864) 555-0187</a><br><a href="mailto:chair@ironandoak.example">chair@ironandoak.example</a></p></div>
+    <div><h2>Hours</h2><dl class="foot-hours"><div class="hrow"><dt>Tuesday to Friday</dt><dd>9 a.m. to 7 p.m.</dd></div><div class="hrow"><dt>Saturday</dt><dd>8 a.m. to 3 p.m.</dd></div><div class="hrow"><dt>Sunday and Monday</dt><dd>Closed</dd></div></dl></div>
+    <div><h2>Follow</h2><p><a href="gallery.html">Instagram</a><br><a href="gallery.html">Facebook</a><br><a href="book.html">Book online any time</a></p></div>
+  </div>
+  <div class="wrap foot-base">
+    <span>&copy; <span data-year>2026</span> Iron &amp; Oak Barber Co. A demo barbershop built for a portfolio. <a href="gallery.html#credits">Photo credits</a></span>
+    <span>Website and booking by Amplify</span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/book.js"></script>
+</body>
+</html>

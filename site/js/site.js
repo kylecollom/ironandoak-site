@@ -174,4 +174,14 @@
     var move = function () { var r = px.parentNode.getBoundingClientRect(), k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; px.style.transform = 'translateY(' + (k * -30).toFixed(1) + 'px)'; tick = false; };
     window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(move); } }, { passive: true }); move();
   }
+
+  // Logo: the razor blade swings open once, then on hover
+  var nm = document.querySelector('.nav-mark');
+  if (nm && !reduce) {
+    var swing = function () { nm.classList.remove('open'); void nm.getBoundingClientRect(); nm.classList.add('open'); };
+    nm.addEventListener('animationend', function () { nm.classList.remove('open'); });
+    setTimeout(swing, 700);
+    var br = nm.closest('.brand');
+    if (br) br.addEventListener('mouseenter', function () { if (!nm.classList.contains('open')) swing(); });
+  }
 })();

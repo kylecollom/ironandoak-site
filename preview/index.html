@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iron & Oak Barber Co. | Barbershop on Foundry Row</title>
+<meta name="claude:search" content="A demo website for a fictional neighborhood barbershop, Iron and Oak Barber Co. Visitors browse the service menu, meet the barbers and book an appointment online by picking a service, a barber and an open time. Dark barber-black and bone pages with brass accents, a classic serif and a barber-pole stripe.">
+<meta name="description" content="Haircuts, hot towel shaves and beard work on Foundry Row. Four barbers, walk-ins when a chair is free, and online booking.">
+<meta property="og:title" content="Iron & Oak Barber Co. | Barbershop on Foundry Row">
+<meta property="og:description" content="Haircuts, hot towel shaves and beard work on Foundry Row. Four barbers, walk-ins when a chair is free, and online booking.">
+<meta name="theme-color" content="#1A1714">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="pg-index">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BarberShop", "name": "Iron & Oak Barber Co.", "slogan": "Sharp cuts. Steady hands.", "telephone": "(864) 555-0187", "priceRange": "$$"}</script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="Iron &amp; Oak Barber Co. home"><svg class="mark nav-mark" viewBox="34 44 212 294" aria-hidden="true"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/><g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/><path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/><path d="M 149 122 L 149 262" stroke="#B08D57" stroke-width="2"/></g><path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="#B08D57"/><rect x="129" y="79" width="22" height="250" rx="11" fill="#F3EBDD"/><rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="#B08D57"/><circle cx="140" cy="95" r="3.5" fill="#B08D57"/><circle cx="140" cy="311" r="3.5" fill="#B08D57"/><clipPath id="mk3"><rect x="123" y="284" width="34" height="24"/></clipPath><g clip-path="url(#mk3)"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/></g><line x1="127" y1="285.5" x2="153" y2="285.5" stroke="#1A1714" stroke-width="3"/><line x1="127" y1="306.5" x2="153" y2="306.5" stroke="#1A1714" stroke-width="3"/><line x1="127.5" y1="101" x2="127.5" y2="123" stroke="#1A1714" stroke-width="3"/><line x1="152.5" y1="101" x2="152.5" y2="123" stroke="#1A1714" stroke-width="3"/></svg><span>Iron &amp; Oak</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="services.html">Services</a><a href="barbers.html">Barbers</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit</a></nav>
+    <a class="btn btn-brass nav-book" href="book.html">Book now</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <nav class="wrap" aria-label="Mobile"><a href="services.html">Services</a><a href="barbers.html">Barbers</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit</a><a href="book.html" class="btn btn-brass">Book now</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <img class="hero-bg" src="img/stock/hero-comb.jpg" alt="" width="1280" height="854">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="status" data-today>Open Tuesday to Saturday</p>
+      <h1 class="lines"><span>Sharp cuts.</span><span>Steady hands.</span></h1>
+      <p class="lede">A neighborhood barbershop on Foundry Row. Hot towels, straight-razor finishes and four barbers who take their time.</p>
+      <div class="actions">
+        <a class="btn btn-brass" href="book.html">Book a chair</a>
+        <a class="btn btn-glass" href="services.html">See the menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap finder-wrap">
+  <form class="finder" action="book.html" data-finder>
+    <p class="finder-title">Find an open chair</p>
+    <div class="finder-row">
+      <label><span>Service</span><select name="svc" data-svc-select></select></label>
+      <label><span>Barber</span><select name="b" data-barber-select><option value="any">First available</option></select></label>
+      <label><span>Day</span><select name="d" data-day-select></select></label>
+      <button class="btn btn-dark" type="submit">See open times</button>
+    </div>
+    <p class="finder-hint" data-finder-hint aria-live="polite"></p>
+  </form>
+</div>
+
+<section class="stats-band">
+  <div class="wrap stats reveal">
+    <div><b data-count="15">15</b><span>years on Foundry Row</span></div>
+    <div><b data-count="4">4</b><span>barbers, all doing the full menu</span></div>
+    <div><b data-count="45" data-suffix=" min">45 min</b><span>for a standard cut, never rushed</span></div>
+    <div><b data-count="3">3</b><span>hot towels on every shave</span></div>
+  </div>
+</section>
+
+<section class="menu-sec">
+  <div class="wrap menu-grid">
+    <figure class="menu-photo reveal">
+      <img src="img/stock/shave.jpg" alt="A barber giving a customer a straight-razor shave in a reclined chair" loading="lazy" width="1024" height="768">
+      <figcaption class="float-note"><span class="dot"></span>Every haircut ends with a hot towel and a razor neckline.</figcaption>
+    </figure>
+    <div class="menu-copy reveal">
+      <h2>The menu</h2>
+      <p class="sub">Prices include the consultation, the hot towel and the finish. Tap any service to book it.</p>
+      <div class="tabs" role="tablist" data-tabs></div>
+      <div class="menu-panel" data-menu-panel></div>
+      <a class="link" href="services.html">Full menu and add-ons</a>
+    </div>
+  </div>
+</section>
+
+<section class="crew-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2>Pick your barber</h2>
+        <p class="sub">Next open times for a standard cut. Tap one and it is yours.</p>
+      </div>
+      <div class="arrows"><button type="button" class="prev" aria-label="Previous barber">&larr;</button><button type="button" class="next" aria-label="Next barber">&rarr;</button></div>
+    </div>
+    <div class="track" data-board tabindex="0" aria-label="Barbers"></div>
+  </div>
+</section>
+
+<section class="note-sec">
+  <div class="wrap">
+    <div class="note-band reveal">
+      <figure class="note-photo"><img src="img/stock/hero.jpg" alt="A barber cutting a customer's hair with scissors and a comb" loading="lazy" width="1024" height="683"></figure>
+      <div class="note-copy">
+        <svg class="mark note-mark" viewBox="34 44 212 294" aria-hidden="true"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/><g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/><path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/><path d="M 149 122 L 149 262" stroke="#B08D57" stroke-width="2"/></g><path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="#B08D57"/><rect x="129" y="79" width="22" height="250" rx="11" fill="#F3EBDD"/><rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="#B08D57"/><circle cx="140" cy="95" r="3.5" fill="#B08D57"/><circle cx="140" cy="311" r="3.5" fill="#B08D57"/><clipPath id="mk2"><rect x="123" y="284" width="34" height="24"/></clipPath><g clip-path="url(#mk2)"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/></g><line x1="127" y1="285.5" x2="153" y2="285.5" stroke="#1A1714" stroke-width="3"/><line x1="127" y1="306.5" x2="153" y2="306.5" stroke="#1A1714" stroke-width="3"/><line x1="127.5" y1="101" x2="127.5" y2="123" stroke="#1A1714" stroke-width="3"/><line x1="152.5" y1="101" x2="152.5" y2="123" stroke="#1A1714" stroke-width="3"/></svg>
+        <p class="big">&ldquo;I opened Iron &amp; Oak because I wanted a shop where nobody gets rushed out of the chair. We book every cut with time to do it right, and the coffee is free whether you are getting a cut or waiting on a friend.&rdquo;</p>
+        <p class="sig">Walt Brannon, owner</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit-sec">
+  <div class="wrap visit-grid">
+    <div class="visit-card reveal">
+      <h2>Come see us</h2>
+      <p class="sub">112 Foundry Row, Upstate South Carolina. Free parking behind the building, off Mill Lane.</p>
+      <dl class="hours"><div class="hrow"><dt>Tuesday to Friday</dt><dd>9 a.m. to 7 p.m.</dd></div><div class="hrow"><dt>Saturday</dt><dd>8 a.m. to 3 p.m.</dd></div><div class="hrow"><dt>Sunday and Monday</dt><dd>Closed</dd></div></dl>
+      <div class="actions"><a class="btn btn-dark" href="book.html">Book a chair</a><a class="btn btn-line-dark" href="visit.html">Directions and FAQ</a></div>
+    </div>
+    <div class="visit-photos reveal">
+      <img src="img/stock/shop.jpg" alt="Red barber chairs in a wood-paneled shop" loading="lazy" width="1024" height="683">
+      <img src="img/stock/parlor.jpg" alt="A classic barber chair in a quiet wood-floored room" loading="lazy" width="1024" height="768">
+    </div>
+  </div>
+</section>
+<a class="fab" href="book.html">Book a chair</a>
+
+</main>
+<div class="pole" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <svg class="mark foot-mark" viewBox="34 44 212 294" aria-hidden="true"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/><g class="blade"><path d="M 134 95 L 146 95 L 149 120 L 149 262 L 141 271 L 131 267 L 131 120 Z" fill="#D9D3C8"/><path d="M 131 124 L 131 266 L 136 268 L 136 124 Z" fill="#F7F3EC"/><path d="M 149 122 L 149 262" stroke="#B08D57" stroke-width="2"/></g><path d="M 136 87 Q 137 59 152 53 L 152 62 Q 144 67 144 87 Z" fill="#B08D57"/><rect x="129" y="79" width="22" height="250" rx="11" fill="#F3EBDD"/><rect x="138.5" y="109" width="3" height="158" rx="1.5" fill="#B08D57"/><circle cx="140" cy="95" r="3.5" fill="#B08D57"/><circle cx="140" cy="311" r="3.5" fill="#B08D57"/><clipPath id="mk1"><rect x="123" y="284" width="34" height="24"/></clipPath><g clip-path="url(#mk1)"><circle cx="140" cy="204" r="92" fill="none" stroke="#B08D57" stroke-width="18"/></g><line x1="127" y1="285.5" x2="153" y2="285.5" stroke="#1A1714" stroke-width="3"/><line x1="127" y1="306.5" x2="153" y2="306.5" stroke="#1A1714" stroke-width="3"/><line x1="127.5" y1="101" x2="127.5" y2="123" stroke="#1A1714" stroke-width="3"/><line x1="152.5" y1="101" x2="152.5" y2="123" stroke="#1A1714" stroke-width="3"/></svg>
+      <p class="foot-name">Iron &amp; Oak</p>
+      <p class="foot-sub"><span></span>Barber Co.<span></span></p>
+    </div>
+    <div><h2>Visit</h2><p>112 Foundry Row<br>Upstate South Carolina</p><p><a href="tel:+18645550187">(864) 555-0187</a><br><a href="mailto:chair@ironandoak.example">chair@ironandoak.example</a></p></div>
+    <div><h2>Hours</h2><dl class="foot-hours"><div class="hrow"><dt>Tuesday to Friday</dt><dd>9 a.m. to 7 p.m.</dd></div><div class="hrow"><dt>Saturday</dt><dd>8 a.m. to 3 p.m.</dd></div><div class="hrow"><dt>Sunday and Monday</dt><dd>Closed</dd></div></dl></div>
+    <div><h2>Follow</h2><p><a href="gallery.html">Instagram</a><br><a href="gallery.html">Facebook</a><br><a href="book.html">Book online any time</a></p></div>
+  </div>
+  <div class="wrap foot-base">
+    <span>&copy; <span data-year>2026</span> Iron &amp; Oak Barber Co. A demo barbershop built for a portfolio. <a href="gallery.html#credits">Photo credits</a></span>
+    <span>Website and booking by Amplify</span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
